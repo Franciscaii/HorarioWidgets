@@ -1,0 +1,39 @@
+{
+  "titulo": "Horario",
+  "vigencia": { "desde": "2026-11-09", "hasta": "2027-01-02" },
+  "franjas": [
+    "18:30-19:10",
+    "19:10-19:50",
+    "19:50-20:30",
+    "20:30-21:10",
+    "21:10-21:50",
+    "21:50-22:30"
+  ],
+  "asignaturas": {
+    "PT": { "nombre": "Proyecto de Título", "sala": "Laboratorio 510", "color": "#DCE4F7" },
+    "BD": { "nombre": "Big Data", "sala": "Laboratorio 507", "color": "#E4DCF5" },
+    "IE": { "nombre": "Innovación y Emprendimiento III", "sala": "Aula 411", "color": "#D5E8DF" },
+    "IA": { "nombre": "Aplicaciones de Inteligencia Artificial", "sala": "Laboratorio 502", "color": "#F9EBD7" },
+    "TD": { "nombre": "Transformación Digital", "sala": "Laboratorio 404", "color": "#CFEDE9" }
+  },
+  "semana": {
+    "LUN": [ { "asignatura": "PT", "bloques": [1, 2, 3] } ],
+    "MAR": [ { "asignatura": "BD", "bloques": [4, 5, 6] } ],
+    "MIE": [],
+    "JUE": [
+      { "asignatura": "IE", "bloques": [1, 2, 3] },
+      { "asignatura": "TD", "bloques": [5, 6] }
+    ],
+    "VIE": [ { "asignatura": "IA", "bloques": [1, 2, 3] } ],
+    "SAB": []
+  },
+  "excepciones": [
+    { "desde": "2026-11-12", "hasta": "2026-11-12", "quitar": [ { "asignatura": "TD" } ] },
+    { "desde": "2026-11-26", "hasta": "2026-11-26", "quitar": [ { "asignatura": "TD" } ] },
+    { "desde": "2026-12-07", "hasta": "2026-12-08", "quitarTodo": true },
+    { "desde": "2026-12-14", "hasta": "2026-12-14", "quitar": [ { "asignatura": "PT", "bloques": [3] } ] },
+    { "desde": "2026-12-17", "hasta": "2026-12-17", "quitar": [ { "asignatura": "TD" } ] },
+    { "desde": "2026-12-21", "hasta": "2026-12-21", "quitar": [ { "asignatura": "PT", "bloques": [3] } ] },
+    { "desde": "2026-12-22", "hasta": "2027-01-02", "quitarTodo": true }
+  ]
+}

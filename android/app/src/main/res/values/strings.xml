@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_descripcion">Tu horario de la semana, se actualiza solo según la fecha</string>
+</resources>

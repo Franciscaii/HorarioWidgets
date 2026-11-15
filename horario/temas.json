@@ -1,0 +1,79 @@
+[
+  {
+    "id": "clasico", "nombre": "Clásico",
+    "cabecera": "#1A3E7A", "cabeceraTexto": "#FFFFFF",
+    "filaDias": "#EEF1F6", "filaDiasTexto": "#5F6B7A",
+    "hoy": "#1A3E7A", "hoyTexto": "#FFFFFF",
+    "tipoFondo": "solido", "fondo": "#FFFFFF", "fondo2": "#E8EEF9",
+    "horaTexto": "#5F6B7A", "celdaTexto": "#3F4A5A",
+    "opacidadFondo": 100, "opacidadCabecera": 100, "opacidadCeldas": 100,
+    "radio": 24, "escalaTexto": 100,
+    "colores": ["#DCE4F7", "#E4DCF5", "#D5E8DF", "#F9EBD7", "#CFEDE9"]
+  },
+  {
+    "id": "noche", "nombre": "Noche",
+    "cabecera": "#111827", "cabeceraTexto": "#F9FAFB",
+    "filaDias": "#1F2937", "filaDiasTexto": "#9CA3AF",
+    "hoy": "#60A5FA", "hoyTexto": "#0F172A",
+    "tipoFondo": "solido", "fondo": "#0F172A", "fondo2": "#1E293B",
+    "horaTexto": "#9CA3AF", "celdaTexto": "#F1F5F9",
+    "opacidadFondo": 100, "opacidadCabecera": 100, "opacidadCeldas": 100,
+    "radio": 24, "escalaTexto": 100,
+    "colores": ["#2C3E73", "#4A3A7A", "#1F5F4F", "#7A5428", "#1B6670"]
+  },
+  {
+    "id": "castillo", "nombre": "Castillo",
+    "cabecera": "#2A1B12", "cabeceraTexto": "#F4C773",
+    "filaDias": "#3A2A1C", "filaDiasTexto": "#E8C98F",
+    "hoy": "#F4A340", "hoyTexto": "#2A1B12",
+    "tipoFondo": "degradado", "fondo": "#1C1410", "fondo2": "#3A2115",
+    "horaTexto": "#CDB38B", "celdaTexto": "#FBEBD0",
+    "opacidadFondo": 88, "opacidadCabecera": 95, "opacidadCeldas": 90,
+    "radio": 18, "escalaTexto": 100,
+    "colores": ["#7A2E22", "#5A3A7A", "#2F5D46", "#9A6A1E", "#2C6470"]
+  },
+  {
+    "id": "cristal", "nombre": "Cristal",
+    "cabecera": "#000000", "cabeceraTexto": "#FFFFFF",
+    "filaDias": "#000000", "filaDiasTexto": "#FFFFFF",
+    "hoy": "#FFFFFF", "hoyTexto": "#111827",
+    "tipoFondo": "solido", "fondo": "#000000", "fondo2": "#000000",
+    "horaTexto": "#FFFFFF", "celdaTexto": "#111827",
+    "opacidadFondo": 30, "opacidadCabecera": 50, "opacidadCeldas": 82,
+    "radio": 24, "escalaTexto": 100,
+    "colores": ["#DCE4F7", "#E4DCF5", "#D5E8DF", "#F9EBD7", "#CFEDE9"]
+  },
+  {
+    "id": "menta", "nombre": "Menta",
+    "cabecera": "#0F766E", "cabeceraTexto": "#FFFFFF",
+    "filaDias": "#E0F2EF", "filaDiasTexto": "#115E59",
+    "hoy": "#0F766E", "hoyTexto": "#FFFFFF",
+    "tipoFondo": "degradado", "fondo": "#FFFFFF", "fondo2": "#E6F7F4",
+    "horaTexto": "#115E59", "celdaTexto": "#134E4A",
+    "opacidadFondo": 100, "opacidadCabecera": 100, "opacidadCeldas": 100,
+    "radio": 28, "escalaTexto": 100,
+    "colores": ["#BFEDE4", "#D3F0C9", "#A7E3D6", "#FBF0B8", "#B5E5F0"]
+  },
+  {
+    "id": "lavanda", "nombre": "Lavanda",
+    "cabecera": "#6D28D9", "cabeceraTexto": "#FFFFFF",
+    "filaDias": "#F1EAFD", "filaDiasTexto": "#5B21B6",
+    "hoy": "#6D28D9", "hoyTexto": "#FFFFFF",
+    "tipoFondo": "solido", "fondo": "#FCFAFF", "fondo2": "#F1EAFD",
+    "horaTexto": "#5B21B6", "celdaTexto": "#3B1F73",
+    "opacidadFondo": 100, "opacidadCabecera": 100, "opacidadCeldas": 100,
+    "radio": 28, "escalaTexto": 100,
+    "colores": ["#E0D4FB", "#F6D5EC", "#D2DEFB", "#FBDDE0", "#D6F0F5"]
+  },
+  {
+    "id": "atardecer", "nombre": "Atardecer",
+    "cabecera": "#BE3A5A", "cabeceraTexto": "#FFF5EE",
+    "filaDias": "#FFE5D9", "filaDiasTexto": "#9D2C49",
+    "hoy": "#BE3A5A", "hoyTexto": "#FFF5EE",
+    "tipoFondo": "degradado", "fondo": "#FFF5EC", "fondo2": "#FFDCE5",
+    "horaTexto": "#9D2C49", "celdaTexto": "#5C1F30",
+    "opacidadFondo": 100, "opacidadCabecera": 100, "opacidadCeldas": 100,
+    "radio": 24, "escalaTexto": 100,
+    "colores": ["#FFD6C2", "#FBC8D8", "#FFE7A8", "#F9BFA0", "#E8CFF5"]
+  }
+]
