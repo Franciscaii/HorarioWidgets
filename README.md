@@ -17,16 +17,45 @@
 
 ---
 
+## Video
+
+Mira la app funcionando en el celular y en el PC:
+
+<p align="center">
+  <a href="https://youtu.be/teEUCiJnlcg">
+    <img src="https://img.youtube.com/vi/teEUCiJnlcg/hqdefault.jpg" width="480" alt="Video de Horario Widget en YouTube">
+  </a>
+</p>
+
+<p align="center"><a href="https://youtu.be/teEUCiJnlcg">Ver en YouTube</a></p>
+
+---
+
+## Descargas
+
+Los ejecutables listos para instalar están en la carpeta [`dist/`](dist/) del repositorio:
+
+| Plataforma | Archivo | Ubicación |
+|---|---|---|
+| Android | [`HorarioWidget.apk`](dist/HorarioWidget.apk) | `dist/HorarioWidget.apk` |
+| Windows | [`HorarioWidget.exe`](dist/HorarioWidget.exe) | `dist/HorarioWidget.exe` |
+
+Al abrir el archivo en GitHub, usa el botón de descarga (*Download raw file*).
+
+---
+
 ## Contenido
 
-1. [Qué hace](#qué-hace)
-2. [Instalación](#instalación)
-3. [Uso](#uso)
-4. [Personalización](#personalización)
-5. [Editar el horario](#editar-el-horario)
-6. [Compilar](#compilar)
-7. [Estructura del proyecto](#estructura-del-proyecto)
-8. [Problemas comunes](#problemas-comunes)
+1. [Video](#video)
+2. [Descargas](#descargas)
+3. [Qué hace](#qué-hace)
+4. [Instalación](#instalación)
+5. [Uso](#uso)
+6. [Personalización](#personalización)
+7. [Editar el horario](#editar-el-horario)
+8. [Compilar](#compilar)
+9. [Estructura del proyecto](#estructura-del-proyecto)
+10. [Problemas comunes](#problemas-comunes)
 
 ---
 
@@ -59,7 +88,7 @@ flowchart LR
 
 ### Android
 
-1. Copia `dist/HorarioWidget.apk` al celular y ábrelo.
+1. Descarga [`dist/HorarioWidget.apk`](dist/HorarioWidget.apk), cópialo al celular y ábrelo.
 2. Si lo pide, permite *Instalar apps desconocidas*.
 3. Abre **Horario Widget** y toca **Añadir widget a la pantalla de inicio**.
 
@@ -67,7 +96,7 @@ flowchart LR
 
 ### Windows
 
-1. Ejecuta `dist/HorarioWidget.exe`. No necesita instalación.
+1. Descarga y ejecuta [`dist/HorarioWidget.exe`](dist/HorarioWidget.exe). No necesita instalación.
 2. El widget aparece en la esquina superior derecha del escritorio.
 3. Arranca solo con Windows. Para desactivarlo: clic derecho > **Iniciar con Windows**.
 
