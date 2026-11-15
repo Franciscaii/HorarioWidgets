@@ -19,15 +19,7 @@
 
 ## Video
 
-Mira la app funcionando en el celular y en el PC:
-
-<p align="center">
-  <a href="https://youtu.be/teEUCiJnlcg">
-    <img src="https://img.youtube.com/vi/teEUCiJnlcg/hqdefault.jpg" width="480" alt="Video de Horario Widget en YouTube">
-  </a>
-</p>
-
-<p align="center"><a href="https://youtu.be/teEUCiJnlcg">Ver en YouTube</a></p>
+Mira la app funcionando en el celular y en el PC: [▶ Ver el video en YouTube](https://youtu.be/teEUCiJnlcg)
 
 ---
 
